@@ -13,7 +13,8 @@ I'm a Data Science graduate passionate about Data Analytics, Python, Artificial 
 - Machine Learning Fundamentals
 
  Projects
-- **Employee Attrition Analysis** – Exploring employee data to identify attrition patterns and business insights.
+- **Employee Attrition Analysis**
+Conducted an exploratory analysis of employee data to identify patterns and factors associated with employee attrition. Performed data cleaning, preprocessing and exploratory data analysis using Python. Developed an interactive Power BI dashboard to present key workforce insights and attrition trends.
 
 # Currently Learning
 - Advanced Python
