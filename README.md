@@ -1,6 +1,6 @@
 # Hi, I'm Shravani Khedekar! 👋
 
-🎓 B.Sc. Data Science Student
+🎓 B.Sc. Data Science Graduate
 
 I'm a Data Science graduate passionate about Data Analytics, Python, Artificial Intelligence, and Machine Learning. I enjoy exploring data, discovering meaningful insights, and building practical projects that solve real-world problems.
 
